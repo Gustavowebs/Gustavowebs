@@ -52,7 +52,7 @@ Atualmente estou aprofundando meus conhecimentos em programação, com foco prin
 
 <br clear="left" />
 
-### 🐍 Contribuições
+### 🐍 Commits
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gustavowebs/Gustavowebs/output/github-snake-dark.svg" />
